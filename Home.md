@@ -1,1 +1,1 @@
-### Visit [http://cylon.js/documentation](http://cylon.js/documentation) for documentation.
+### Visit [http://cylonjs.com/documentation](http://cylonjs.com/documentation) for documentation.
