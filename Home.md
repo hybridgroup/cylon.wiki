@@ -1,1 +1,1 @@
-Welcome to the cylon wiki!
+### Visit [http://cylon.js/documentation](http://cylon.js/documentation) for documentation.
